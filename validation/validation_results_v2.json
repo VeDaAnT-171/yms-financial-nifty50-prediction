@@ -1,0 +1,61 @@
+{
+  "best_weights": {
+    "ExtraTrees": 0.4,
+    "LogisticRegression": 0.1,
+    "SVC_RBF": 0.5
+  },
+  "best_threshold": 0.59,
+  "best_ens_metrics": {
+    "precision": 0.701,
+    "recall": 0.4192,
+    "score": 0.7747,
+    "tp": 612,
+    "fp": 261,
+    "tn": 1679,
+    "fn": 848,
+    "flagged": 873,
+    "actual_pos": 1460,
+    "pr_auc": 0.6576
+  },
+  "chronological_val": {
+    "precision": 0.6591,
+    "recall": 0.078,
+    "score": 0.4797,
+    "tp": 29,
+    "fp": 15,
+    "tn": 813,
+    "fn": 343,
+    "flagged": 44,
+    "actual_pos": 372,
+    "pr_auc": 0.478
+  },
+  "high_vol_regime": {
+    "precision": 0.7043,
+    "recall": 0.5883,
+    "score": 0.8193,
+    "tp": 543,
+    "fp": 228,
+    "tn": 549,
+    "fn": 380,
+    "flagged": 771,
+    "actual_pos": 923,
+    "pr_auc": null
+  },
+  "low_vol_regime": {
+    "precision": 0.6765,
+    "recall": 0.1285,
+    "score": 0.5722,
+    "tp": 69,
+    "fp": 33,
+    "tn": 1130,
+    "fn": 468,
+    "flagged": 102,
+    "actual_pos": 537,
+    "pr_auc": null
+  },
+  "platt": {
+    "a": 1.01607004242942,
+    "b": -0.00048174638365915877,
+    "used": false
+  }
+}

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+eval_predictions/
+eval_score.json
+test_out/
+.DS_Store
